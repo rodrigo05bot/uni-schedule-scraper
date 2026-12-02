@@ -891,10 +891,9 @@ SUMMARY:Терминология и комуникация в медици
 DTSTART:20261210T134500Z
 DTEND:20261210T151500Z
 UID:1460952@muv.mihoff.de
-DESCRIPTION:Activity: Excercise\nBuilding: Main Building\nClassroom: ІV-t
- h Аuditorium\nFloor: 1\nLecturer: Boyana Angelova Angelova\nGroup: 1\, 2
- \nUniID: 1460952
-LOCATION:ІV-th Аuditorium\, Main Building
+DESCRIPTION:Activity: Excercise\nBuilding: Main Building\nClassroom: 431\n
+ Floor: 4\nLecturer: Boyana Angelova Angelova\nGroup: 1\, 2\nUniID: 1460952
+LOCATION:431\, Main Building
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Reminder: Терминология и комуникация 
@@ -14381,9 +14380,8 @@ SUMMARY:Терминология и комуникация в медици
 DTSTART:20261202T093000Z
 DTEND:20261202T110000Z
 UID:1460870@muv.mihoff.de
-DESCRIPTION:Activity: Excercise\nBuilding: Main Building\nClassroom: 407\n
- Floor: 4\nLecturer: Albena Nedkova Dobreva\nGroup: 23\, 24\nUniID: 1460870
-LOCATION:407\, Main Building
+DESCRIPTION:Activity: Excercise\nLecturer: Daniela Hristova Ivanova\nGroup
+ : 23\, 24\nUniID: 1460870
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Reminder: Терминология и комуникация 

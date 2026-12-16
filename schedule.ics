@@ -7117,7 +7117,7 @@ SUMMARY:Propaedeutics of Internal Medicine
 DTSTART:20261201T073000Z
 DTEND:20261201T104500Z
 UID:1476795@muv.mihoff.de
-DESCRIPTION:Activity: Excercise\nLecturer: YAnitsa Milkova Dimitrova\nGrou
+DESCRIPTION:Activity: Excercise\nLecturer: Petar Stoyanov Karaivanov\nGrou
  p: 18\nUniID: 1476795
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -7130,8 +7130,8 @@ SUMMARY:Propaedeutics of Internal Medicine
 DTSTART:20261202T074500Z
 DTEND:20261202T091500Z
 UID:1476967@muv.mihoff.de
-DESCRIPTION:Activity: Excercise\nLecturer: Yavor Kirilov Hinov\nGroup: 18
- \nUniID: 1476967
+DESCRIPTION:Activity: Excercise\nLecturer: Petar Stoyanov Karaivanov\nGrou
+ p: 18\nUniID: 1476967
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Reminder: Propaedeutics of Internal Medicine
@@ -7240,7 +7240,7 @@ SUMMARY:Propaedeutics of Internal Medicine
 DTSTART:20261215T073000Z
 DTEND:20261215T104500Z
 UID:1476796@muv.mihoff.de
-DESCRIPTION:Activity: Excercise\nLecturer: YAnitsa Milkova Dimitrova\nGrou
+DESCRIPTION:Activity: Excercise\nLecturer: Petar Stoyanov Karaivanov\nGrou
  p: 18\nUniID: 1476796
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -7253,8 +7253,8 @@ SUMMARY:Propaedeutics of Internal Medicine
 DTSTART:20261216T074500Z
 DTEND:20261216T091500Z
 UID:1476969@muv.mihoff.de
-DESCRIPTION:Activity: Excercise\nLecturer: Yavor Kirilov Hinov\nGroup: 18
- \nUniID: 1476969
+DESCRIPTION:Activity: Excercise\nLecturer: Petar Stoyanov Karaivanov\nGrou
+ p: 18\nUniID: 1476969
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Reminder: Propaedeutics of Internal Medicine
@@ -7321,8 +7321,8 @@ SUMMARY:Propaedeutics of Internal Medicine
 DTSTART:20261222T073000Z
 DTEND:20261222T104500Z
 UID:1476797@muv.mihoff.de
-DESCRIPTION:Activity: Excercise\nLecturer: Yavor Kirilov Hinov\nGroup: 18
- \nUniID: 1476797
+DESCRIPTION:Activity: Excercise\nLecturer: Petar Stoyanov Karaivanov\nGrou
+ p: 18\nUniID: 1476797
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Reminder: Propaedeutics of Internal Medicine
@@ -7334,7 +7334,7 @@ SUMMARY:Propaedeutics of Internal Medicine
 DTSTART:20261223T074500Z
 DTEND:20261223T091500Z
 UID:1476970@muv.mihoff.de
-DESCRIPTION:Activity: Excercise\nLecturer: YAnitsa Milkova Dimitrova\nGrou
+DESCRIPTION:Activity: Excercise\nLecturer: Petar Stoyanov Karaivanov\nGrou
  p: 18\nUniID: 1476970
 BEGIN:VALARM
 ACTION:DISPLAY

@@ -272,6 +272,69 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:General Pathology
+DTSTART:20270205T053000Z
+DTEND:20270205T061500Z
+UID:1501648@muv.mihoff.de
+DESCRIPTION:Activity: Exam\nBuilding: „СВ. МАРИНА“ - Секц
+ ионен блок\nClassroom: 2\nFloor: 1\nGroup: 1\, 2\, 3\, 4\, 5\, 6
+ \, 7\, 8\, 9\, 10\, 11\, 12\, 13\, 14\, 15\, 16\, 17\, 18\, 19\, 20\, 21\,
+  22\, 23\, 24\nUniID: 1501648
+LOCATION:2\, „СВ. МАРИНА“ - Секционен блок
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reminder: General Pathology
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:General Pathology
+DTSTART:20270209T060000Z
+DTEND:20270209T064500Z
+UID:1501649@muv.mihoff.de
+DESCRIPTION:Activity: Exam\nBuilding: „СВ. МАРИНА“ - Секц
+ ионен блок\nClassroom: 2\nFloor: 1\nGroup: 1\, 2\, 3\, 4\, 5\, 6
+ \, 7\, 8\, 9\, 10\, 11\, 12\, 13\, 14\, 15\, 16\, 17\, 18\, 19\, 20\, 21\,
+  22\, 23\, 24\nUniID: 1501649
+LOCATION:2\, „СВ. МАРИНА“ - Секционен блок
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reminder: General Pathology
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:General Pathology
+DTSTART:20270211T060000Z
+DTEND:20270211T064500Z
+UID:1501650@muv.mihoff.de
+DESCRIPTION:Activity: Exam\nBuilding: „СВ. МАРИНА“ - Секц
+ ионен блок\nClassroom: 2\nFloor: 1\nGroup: 1\, 2\, 3\, 4\, 5\, 6
+ \, 7\, 8\, 9\, 10\, 11\, 12\, 13\, 14\, 15\, 16\, 17\, 18\, 19\, 20\, 21\,
+  22\, 23\, 24\nUniID: 1501650
+LOCATION:2\, „СВ. МАРИНА“ - Секционен блок
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reminder: General Pathology
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:General Pathology
+DTSTART:20270119T060000Z
+DTEND:20270119T064500Z
+UID:1501644@muv.mihoff.de
+DESCRIPTION:Activity: Exam\nBuilding: „СВ. МАРИНА“ - Секц
+ ионен блок\nClassroom: 2\nFloor: 1\nGroup: 6\, 7\, 8\, 9\, 10\nUn
+ iID: 1501644
+LOCATION:2\, „СВ. МАРИНА“ - Секционен блок
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reminder: General Pathology
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Терминология и комуникация в медици
  нската практика eng
 DTSTART:20261207T130000Z
